@@ -93,6 +93,12 @@ const x = externalUrl(event.contact.xUrl);
             ["開催日", event.date ?? event.dateEstimate],
             ["開催時間", event.hours ?? "調整中"],
             ["会場", event.venue.name ?? "未定"],
+            [
+              "募集スペース数",
+              event.circle.spaces === null
+                ? "未定"
+                : `${event.circle.spaces}スペース`,
+            ],
             ["主催", event.organizer ?? "未定"],
           ]}
         />

@@ -39,8 +39,12 @@ const app = event.circle;
     <h2 class="subheading">募集要項</h2>
     <InfoTable
       rows={[
-        ["申込開始", app.startDate ?? "未定"],
-        ["申込締切", app.deadline ?? "未定"],
+        [
+          "募集期間",
+          app.startDate || app.deadline
+            ? `${app.startDate ?? ""}〜${app.deadline ?? ""}`
+            : "未定",
+        ],
         ["スペース参加費", yen(app.fee)],
         ["参加資格", app.eligibility ?? tba],
         ["サークルカット", app.cut ?? tba],

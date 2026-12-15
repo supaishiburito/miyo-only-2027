@@ -54,6 +54,7 @@ interface EventConfig {
     url: string | null;
     startDate: string | null;
     deadline: string | null;
+    spaces: number | null;
     fee: number | null;
     eligibility: string | null;
     cut: string | null;
@@ -73,24 +74,25 @@ export const event: EventConfig = {
   homeTitle: "キミと綴るプロット",
   homeSubtitle: "A Plot Penned With You",
   description:
-    "『ブルーアーカイブ』の桜井ミヨをテーマにした非公式の同人誌即売会。2027年8月に開催予定です。",
-  date: null,
-  dateEstimate: "2027年8月開催予定",
-  hours: null,
-  organizer: null,
+    "『ブルーアーカイブ』の桜井ミヨをテーマにした非公式の同人誌即売会。2027年8月28日に開催します。",
+  date: "2027年8月28日",
+  dateEstimate: "2027年8月28日開催予定",
+  hours: "前半 11:00〜13:30 / 後半 15:00〜17:30",
+  organizer: "桜井ミヨオンリー同人誌即売会準備会",
   venue: {
-    name: null,
-    address: null,
+    name: "イベントスペースリドル",
+    address: "〒144-0035 東京都大田区南蒲田2丁目15-2-B1",
     station: null,
     directions: null,
     entrance: null,
     mapUrl: null,
-    mapEmbedUrl: null,
+    mapEmbedUrl:
+      "https://www.google.com/maps?q=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%A4%A7%E7%94%B0%E5%8C%BA%E5%8D%97%E8%92%B2%E7%94%B02%E4%B8%81%E7%9B%AE15-2&output=embed",
   },
   contact: {
-    email: "supaishiburito@gmail.com",
+    email: "miyo34only@gmail.com",
     formUrl: null,
-    xUrl: "https://x.com/supaishiburito",
+    xUrl: "https://x.com/miyo_only",
   },
   images: {
     main: "/images/main-visual.webp",
@@ -121,8 +123,9 @@ export const event: EventConfig = {
   circle: {
     status: "preparing",
     url: null,
-    startDate: null,
+    startDate: "2027年3月28日",
     deadline: null,
+    spaces: 20,
     fee: null,
     eligibility: null,
     cut: null,
