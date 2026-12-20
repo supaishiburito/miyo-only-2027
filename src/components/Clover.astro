@@ -1,0 +1,37 @@
+---
+interface Props {
+  size?: number;
+  id?: string;
+}
+
+// The four-leaf clover from the opening animation, shared with the header.
+const { size = 64, id = "clover-leaf" } = Astro.props;
+---
+
+<svg
+  viewBox="0 0 64 70"
+  width={size}
+  height={Math.round((size * 70) / 64)}
+  aria-hidden="true"
+  focusable="false"
+>
+  <defs>
+    <path
+      {id}
+      d="M32 31c-5-4-13-10-13-17a7 7 0 0 1 13-3.6A7 7 0 0 1 45 14c0 7-8 13-13 17Z"
+    />
+  </defs>
+  <path
+    d="M32 33c-1 12 3 23 14 29"
+    fill="none"
+    stroke="#4c704d"
+    stroke-width="2.4"
+    stroke-linecap="round"
+  />
+  <g transform="rotate(13 32 32)">
+    <use href={`#${id}`} fill="#789b68" />
+    <use href={`#${id}`} transform="rotate(90 32 32)" fill="#65875b" />
+    <use href={`#${id}`} transform="rotate(180 32 32)" fill="#75956a" />
+    <use href={`#${id}`} transform="rotate(270 32 32)" fill="#5d8056" />
+  </g>
+</svg>

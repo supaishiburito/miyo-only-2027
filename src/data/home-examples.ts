@@ -1,13 +1,4 @@
 export const homeExamples = {
-  circles: ["ブリトスキ", "ブリトスキ 1", "ブリトスキ 2", "ブリトスキ 3"].map(
-    (name) => ({
-      name,
-      booth: null,
-      cut: "/images/buritosuki-circle.webp",
-      x: null,
-      pixiv: null,
-    }),
-  ),
   location: {
     name: "東京駅",
     embedUrl:

@@ -73,20 +73,13 @@
   color: #846b41;
   flex: none;
 }
-.hero h1 {
-  margin-block: 0.3em 0.12em;
-  color: var(--poster-ink);
-  font: 750 clamp(1.9rem, 3.8vw, 3.55rem)/1.35 var(--font-serif);
-  letter-spacing: -0.025em;
-  line-break: strict;
-  word-break: auto-phrase;
-  text-wrap: balance;
+.hero-title {
+  margin-block: 0.6rem 0.2rem;
 }
-.hero-subtitle {
-  color: #41604b;
-  font: 400 clamp(1.35rem, 2.55vw, 2.4rem)/1.2 var(--font-display);
-  letter-spacing: 0.025em;
-  text-wrap: balance;
+.hero-title img {
+  display: block;
+  width: min(100%, 560px);
+  height: auto;
 }
 .hero-art {
   grid-area: art;
@@ -193,6 +186,9 @@
   .hero-date,
   .hero-actions {
     justify-content: center;
+  }
+  .hero-title img {
+    margin-inline: auto;
   }
   .hero-art {
     margin-inline: auto;

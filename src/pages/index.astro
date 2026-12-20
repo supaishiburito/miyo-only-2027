@@ -5,13 +5,9 @@ import SectionTitle from "../components/SectionTitle.astro";
 import InfoTable from "../components/InfoTable.astro";
 import CircleCards from "../components/CircleCards.astro";
 import HomeAccess from "../components/HomeAccess.astro";
-import { homeExamples } from "../data/home-examples";
 import { event } from "../config/event";
 import { externalUrl, localImage, mailLink } from "../utils/content";
 import circles from "../data/circles.json";
-// These two subsets cover the kana and the kanji in the homepage headline.
-import headlineKana from "@fontsource-variable/noto-serif-jp/files/noto-serif-jp-119-wght-normal.woff2?url";
-import headlineKanji from "@fontsource-variable/noto-serif-jp/files/noto-serif-jp-79-wght-normal.woff2?url";
 import "../styles/home.css";
 import "../styles/poster.css";
 
@@ -23,17 +19,6 @@ const x = externalUrl(event.contact.xUrl);
 ---
 
 <Layout title={`${event.homeTitle} -${event.homeSubtitle}-`}>
-  <Fragment slot="font-preloads">
-    {[headlineKana, headlineKanji].map((href) => (
-      <link
-        rel="preload"
-        as="font"
-        type="font/woff2"
-        {href}
-        crossorigin="anonymous"
-      />
-    ))}
-  </Fragment>
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-frame" aria-hidden="true"></div>
     <div class="hero-heading">
@@ -41,10 +26,16 @@ const x = externalUrl(event.contact.xUrl);
         <Icon name="flower" size={18} />
         {event.subtitle}
       </p>
-      <h1 id="hero-title">{event.homeTitle}</h1>
-      <p class="hero-subtitle" lang="en">
-        -{event.homeSubtitle}-
-      </p>
+      <h1 id="hero-title" class="hero-title">
+        <img
+          src="/images/title-logo.webp"
+          alt={`${event.homeTitle} -${event.homeSubtitle}-`}
+          width="2000"
+          height="531"
+          fetchpriority="high"
+          decoding="async"
+        />
+      </h1>
     </div>
     {mainImage && (
       <div class="hero-art">
@@ -109,15 +100,20 @@ const x = externalUrl(event.contact.xUrl);
   <div class="wrap home-details">
     <section id="circles" aria-labelledby="home-circles-heading">
       <SectionTitle title="参加サークル" id="home-circles-heading" />
-      <CircleCards
-        circles={circles.length ? circles.slice(0, 4) : homeExamples.circles}
-        heading="h3"
-        showPendingBooth={false}
-      />
-      {circles.length > 0 && (
-        <a class="text-link home-details-link" href="/circles/">
-          参加サークル一覧 <Icon name="arrow" size={16} />
-        </a>
+      {circles.length ? (
+        <>
+          <CircleCards circles={circles.slice(0, 4)} heading="h3" />
+          <a class="text-link home-details-link" href="/circles/">
+            参加サークル一覧 <Icon name="arrow" size={16} />
+          </a>
+        </>
+      ) : (
+        <div class="empty-state">
+          <span class="ornament">
+            <Icon name="book" size={29} />
+          </span>
+          <p>参加サークルは後日公開予定です。</p>
+        </div>
       )}
     </section>
     <HomeAccess />

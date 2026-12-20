@@ -1,7 +1,7 @@
 ---
 import { event } from "../config/event";
 import { localImage } from "../utils/content";
-import Icon from "./Icon.astro";
+import Clover from "./Clover.astro";
 const logo = localImage(event.images.logo);
 ---
 
@@ -11,7 +11,7 @@ const logo = localImage(event.images.logo);
   ) : (
     <>
       <span class="brand-icon">
-        <Icon name="flower" size={21} />
+        <Clover size={24} id="brand-leaf" />
       </span>
       <span>{event.shortName}</span>
     </>

@@ -13,14 +13,9 @@ interface Circle {
 interface Props {
   circles: readonly Circle[];
   heading?: "h2" | "h3";
-  showPendingBooth?: boolean;
 }
 
-const {
-  circles,
-  heading: Heading = "h2",
-  showPendingBooth = true,
-} = Astro.props;
+const { circles, heading: Heading = "h2" } = Astro.props;
 ---
 
 <ul class="circle-grid">
@@ -42,9 +37,7 @@ const {
             <Icon name="book" size={32} />
           )}
         </div>
-        {(circle.booth || showPendingBooth) && (
-          <p class="badge">{circle.booth ?? "配置未定"}</p>
-        )}
+        {circle.booth && <p class="badge">{circle.booth}</p>}
         <Heading>{circle.name}</Heading>
         {(x || pixiv) && (
           <div class="flex gap-4">
