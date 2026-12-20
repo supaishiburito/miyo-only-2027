@@ -10,23 +10,20 @@
     </g>
   </defs>
   <g stroke="#78886a" stroke-width="1.15" stroke-linecap="round">
-    <path d="M21 217c74-1 111-41 121-99 5-29 1-48 13-71M46 214c54-23 64-66 59-114M99 194c37 2 65-15 79-44"/>
-    <path d="M72 208c-24-4-38-16-40-31 0-8 9-10 12-2M138 149c22-17 34-16 36-7M105 126c-22-17-33-18-38-14"/>
-    <use href="#leaf" transform="translate(64 209) rotate(-75) scale(.8)"/>
-    <use href="#leaf" transform="translate(86 193) rotate(58) scale(.71)"/>
-    <use href="#leaf" transform="translate(98 171) rotate(-68) scale(.95)"/>
-    <use href="#leaf" transform="translate(102 151) rotate(37) scale(.75)"/>
-    <use href="#leaf" transform="translate(104 129) rotate(-64) scale(.64)"/>
-    <use href="#leaf" transform="translate(124 170) rotate(83) scale(.84)"/>
-    <use href="#leaf" transform="translate(136 146) rotate(-28) scale(.8)"/>
-    <use href="#leaf" transform="translate(142 122) rotate(53) scale(.95)"/>
-    <use href="#leaf" transform="translate(144 99) rotate(-48) scale(.88)"/>
-    <use href="#leaf" transform="translate(146 74) rotate(38) scale(.77)"/>
-    <use href="#leaf" transform="translate(163 172) rotate(65) scale(.72)"/>
-    <use href="#leaf" transform="translate(151 184) rotate(-12) scale(.5)"/>
-    <use href="#blossom" transform="translate(157 44) rotate(23) scale(1.2)"/>
-    <use href="#blossom" transform="translate(105 98) rotate(-32) scale(.84)"/>
-    <use href="#blossom" transform="translate(177 151) rotate(14) scale(.72)"/>
-    <use href="#blossom" transform="translate(67 112) rotate(34) scale(.46)"/>
+    <path d="M21 217C95 216 132 176 142 118C147 89 143 70 155 47 M46 214C100 191 110 148 105 100 M111 183C130 184 160 172 178 150 M105 139C96 128 80 116 68 113"/>
+    <use href="#leaf" transform="translate(145 94) rotate(15) scale(0.75)"/>
+    <use href="#leaf" transform="translate(86 203) rotate(73) scale(0.85)"/>
+    <use href="#leaf" transform="translate(116 178) rotate(-45) scale(0.85)"/>
+    <use href="#leaf" transform="translate(136 143) rotate(30) scale(0.85)"/>
+    <use href="#leaf" transform="translate(84 188) rotate(-43) scale(0.75)"/>
+    <use href="#leaf" transform="translate(100 160) rotate(-65) scale(0.75)"/>
+    <use href="#leaf" transform="translate(106 128) rotate(14) scale(0.64)"/>
+    <use href="#leaf" transform="translate(138 178) rotate(81) scale(0.65)"/>
+    <use href="#leaf" transform="translate(161 166) rotate(66) scale(0.55)"/>
+    <use href="#leaf" transform="translate(88 123) rotate(-43) scale(0.50)"/>
+    <use href="#blossom" transform="translate(155 47) rotate(23) scale(1.2)"/>
+    <use href="#blossom" transform="translate(105 100) rotate(-32) scale(0.84)"/>
+    <use href="#blossom" transform="translate(178 150) rotate(14) scale(0.72)"/>
+    <use href="#blossom" transform="translate(68 113) rotate(34) scale(0.46)"/>
   </g>
 </svg>
