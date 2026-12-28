@@ -39,14 +39,21 @@ const x = externalUrl(event.contact.xUrl);
     </div>
     {mainImage && (
       <div class="hero-art">
-        <img
-          src={mainImage}
-          alt={event.images.alt}
-          width={event.images.mainSize?.width}
-          height={event.images.mainSize?.height}
-          fetchpriority="high"
-          decoding="async"
-        />
+        <figure class="hero-art-frame">
+          <img
+            src={mainImage}
+            alt={event.images.alt}
+            width={event.images.mainSize?.width}
+            height={event.images.mainSize?.height}
+            fetchpriority="high"
+            decoding="async"
+          />
+          {event.images.credit && (
+            <figcaption class="hero-art-credit">
+              {event.images.credit}
+            </figcaption>
+          )}
+        </figure>
       </div>
     )}
     <div class="hero-details">

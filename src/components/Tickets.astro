@@ -8,35 +8,37 @@ const purchase =
 ---
 
 <div class="ticket-grid">
-  <article class="panel">
-    <span class="mini-icon">
-      <Icon name="ticket" />
-    </span>
-    <span class="badge">{saleLabel(presale)}</span>
-    <h2>前売り券</h2>
-    <p>オンラインで購入するチケットです。</p>
-    <strong class="price">{yen(presale.price)}</strong>
-    {(presale.startDate || presale.endDate) && (
-      <p>
-        販売期間：{presale.startDate ?? "未定"} ～ {presale.endDate ?? "未定"}
-      </p>
-    )}
-    {purchase ? (
-      <a class="button primary" href={purchase}>
-        チケットを購入する <Icon name="arrow" size={17} />
-      </a>
-    ) : (
-      <button class="button primary" disabled>
-        チケットを購入する
-      </button>
-    )}
-  </article>
+  {presale.enabled && (
+    <article class="panel">
+      <span class="mini-icon">
+        <Icon name="ticket" />
+      </span>
+      <span class="badge">{saleLabel(presale)}</span>
+      <h2>前売り券</h2>
+      <p>オンラインで購入するチケットです。</p>
+      <strong class="price">{yen(presale.price)}</strong>
+      {(presale.startDate || presale.endDate) && (
+        <p>
+          販売期間：{presale.startDate ?? "未定"} ～ {presale.endDate ?? "未定"}
+        </p>
+      )}
+      {purchase ? (
+        <a class="button primary" href={purchase}>
+          チケットを購入する <Icon name="arrow" size={17} />
+        </a>
+      ) : (
+        <button class="button primary" disabled>
+          チケットを購入する
+        </button>
+      )}
+    </article>
+  )}
   <article class="panel">
     <span class="mini-icon">
       <Icon name="pin" />
     </span>
     <span class="badge">{onsite.enabled ? saleLabel(onsite) : "販売なし"}</span>
-    <h2>当日券</h2>
+    <h2>{presale.enabled ? "当日券" : "一般参加"}</h2>
     <p>
       {onsite.enabled
         ? "会場で販売するチケットです。"

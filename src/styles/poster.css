@@ -102,6 +102,17 @@
     0 8px 0 -3px #b6b99b,
     0 25px 40px -23px #34413991;
 }
+.hero-art-frame {
+  max-width: 100%;
+  margin: 0;
+}
+.hero-art-credit {
+  margin-top: 0.7rem;
+  text-align: right;
+  color: #3f5846;
+  font: 600 0.72rem/1.6 var(--font-sans);
+  letter-spacing: 0.04em;
+}
 .hero-details {
   grid-area: details;
   padding-top: clamp(1rem, 2.6vw, 2rem);

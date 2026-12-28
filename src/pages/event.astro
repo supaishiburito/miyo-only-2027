@@ -1,0 +1,28 @@
+---
+import Interior from "../layouts/Interior.astro";
+import InfoTable from "../components/InfoTable.astro";
+import { event, tba } from "../config/event";
+import { yen } from "../utils/content";
+const party = event.afterParty;
+---
+
+<Interior
+  title="イベント"
+  description="即売会と一緒に開催する企画をご案内します。"
+>
+  <section class="panel">
+    <h2>アフターパーティー</h2>
+    <p>アフターパーティーを予定しています。</p>
+    <InfoTable
+      rows={[
+        [
+          "参加費",
+          party.fee === null ? tba : `${yen(party.fee)}（一般参加費とは別）`,
+        ],
+        ["日時", party.date ?? tba],
+        ["会場", party.venue ?? tba],
+        ["申込方法", party.application ?? tba],
+      ]}
+    />
+  </section>
+</Interior>
