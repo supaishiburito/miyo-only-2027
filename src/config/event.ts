@@ -36,6 +36,7 @@ interface EventConfig {
     mainSize?: { width: number; height: number };
     logo: string;
     alt: string;
+    credit: string | null;
   };
   ticket: {
     presale: Sale & {
@@ -62,6 +63,12 @@ interface EventConfig {
     adultWorks: string | null;
     cancellation: string | null;
     reviewAndPayment: string | null;
+  };
+  afterParty: {
+    fee: number | null;
+    date: string | null;
+    venue: string | null;
+    application: string | null;
   };
   schedule: { time: string; label: string }[];
   privacy: string | null;
@@ -100,6 +107,7 @@ export const event: EventConfig = {
     mainSize: { width: 1050, height: 1485 },
     logo: "/images/event-logo.svg",
     alt: "桜井ミヨ",
+    credit: "イラスト：@supaishiburito",
   },
   ticket: {
     presale: {
@@ -113,7 +121,7 @@ export const event: EventConfig = {
     onsite: {
       enabled: true,
       status: "preparing",
-      price: null,
+      price: 1000,
       paymentMethods: [],
     },
     qrInstructions: null,
@@ -127,7 +135,7 @@ export const event: EventConfig = {
     startDate: "2027年1月11日",
     deadline: "2027年5月23日",
     spaces: 20,
-    fee: null,
+    fee: 4500,
     eligibility: null,
     cut: null,
     works: null,
@@ -135,6 +143,12 @@ export const event: EventConfig = {
       "前半（11:00〜13:30）のみ頒布できます。後半（15:00〜17:30）は成人向け作品の頒布はできません。",
     cancellation: null,
     reviewAndPayment: null,
+  },
+  afterParty: {
+    fee: 500,
+    date: null,
+    venue: null,
+    application: null,
   },
   schedule: [],
   privacy: null,
